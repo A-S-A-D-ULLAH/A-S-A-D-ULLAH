@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Asad%20Ullah&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=Computer%20Vision%20%26%20Machine%20Learning%20Engineer&descAlignY=58&descSize=18" alt="Asad Ullah banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Asad%20Ullah&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=Computer%20Vision%20%C2%B7%20Machine%20Learning%20Engineer&descAlignY=58&descSize=18" alt="Asad Ullah banner" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2C9CDB&center=true&vCenter=true&width=640&lines=Computer+Vision+Engineer+%40+Railnova;50%2B+anomaly+detection+models+in+production;Industrial+inspection+%C2%B7+MLOps+%C2%B7+LLMs;Building+PathSense+on+the+side+%F0%9F%9A%B2" alt="Typing intro" />
