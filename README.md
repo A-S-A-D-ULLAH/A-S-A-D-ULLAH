@@ -22,7 +22,7 @@ I'm a **Machine Learning Engineer** at **[Railnova](https://www.railnova.eu/)** 
 
 - 🏭 **Now:** building **automated optical inspection (AOI)** for electronics manufacturing at Railnova: defect and anomaly detection on PCBs, per-component model training, model traceability, and production monitoring and alerting.
 - 🚲 **Side project:** **PathSense**, AI surface inspection for cycling paths. It detects potholes and cracks, grades their severity, scores path condition and puts it on a map, so maintenance teams fix the worst stretches first *(YOLO + FastAPI)*.
-- 🎓 **MSc Applied Informatics: AI & Data Science**, Vrije Universiteit Brussel (2024–2026) · **BSc Computer Science**, COMSATS University Islamabad (2018–2022).
+- 🎓 **MSc Applied Informatics: AI & Data Science**, Vrije Universiteit Brussel (2025–2027) · **BSc Computer Science**, COMSATS University Islamabad (2018–2022).
 - 💬 **Ask me about:** object detection, anomaly detection, segmentation, explainable AI, MLOps for vision models, ONNX and edge deployment.
 - 📫 **Reach me:** [asad303010@gmail.com](mailto:asad303010@gmail.com)
 
