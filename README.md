@@ -28,24 +28,6 @@ I'm a **Machine Learning Engineer** at **[Railnova](https://www.railnova.eu/)** 
 
 ---
 
-## 💼 Experience
-
-**Machine Learning Engineer** · [Railnova](https://www.railnova.eu/) · Brussels · *Feb 2026 – Present*<br/>
-Automated optical inspection of PCBs: training and evaluating defect and anomaly detection models, a per-component model registry with full training traceability, and production monitoring with automatic alerts for abnormal boards.
-
-**Python Developer** · *Feb 2025 – Sep 2025*<br/>
-Time-series forecasting models for energy consumption optimisation (Prophet, scikit-learn), supporting green-energy initiatives; deployed scalable forecasting solutions with data scientists and engineers.
-
-**AI Engineer** · *Jun 2023 – Jul 2024*<br/>
-Designed and deployed computer vision solutions for client products, from data analysis and model development to performance tuning in production.
-
-**Deep Learning Intern** · Bytewise (remote) · *Mar 2023 – May 2023*<br/>
-Built and tuned neural networks: layer design, optimiser selection and custom loss functions.
-
-**Freelance ML Engineer** · Fiverr · *2022 – Present*<br/>
-Machine learning, deep learning and data-processing projects for international clients.
-
----
 
 ## 🛠️ Tech stack
 
