@@ -26,25 +26,6 @@ I'm a **Computer Vision Engineer** at **[Railnova](https://www.railnova.eu/)** i
 - 💬 **Ask me about:** anomaly detection, object detection, segmentation, explainable AI, MLOps, edge deployment (ONNX, TensorRT, Jetson).
 - 🌐 **Portfolio:** [a-s-a-d-ullah.github.io/Asad-Ullah.github.io](https://a-s-a-d-ullah.github.io/Asad-Ullah.github.io/)
 
----
-
-## 💼 Experience
-
-**Computer Vision Engineer** · [Railnova](https://www.railnova.eu/) · Brussels · *Feb 2026 – Present*<br/>
-Develop, fine-tune and retrain 50+ anomaly detection models for AOI of electronic boards; cut false rejects to 2.7% through FP/FN root-cause analysis; Grafana dashboards for production and model monitoring; code review, unit tests, CI/CD and Docker deployment.
-
-**AI Engineer** · ReVolta · Brussels · *Feb 2025 – Sep 2025*<br/>
-ML-driven predictive analytics and energy optimisation for grid, solar (PV) and batteries; charge/discharge and grid strategies with **up to 50% energy cost reduction**; real-time forecasting pipelines.
-
-**AI Engineer** · xis.ai · Sternenfels, Germany · *Jun 2023 – Jul 2024*<br/>
-Founding-stage industrial vision startup. Built **xis dev**, a no-code AI platform for factory operators (label, train, run live inference); YOLO, Anomalib and DETR models for many inspection scenarios; industrial cameras and **NVIDIA Jetson** edge inference.
-
----
-
-## 📄 Publications
-
-- **Classifying and Localizing Abnormalities in Brain MRI using Channel Attention Based Semi-Bayesian Ensemble Voting Mechanism and Convolutional Auto-Encoder.** *IEEE Access*, 2023. [doi:10.1109/ACCESS.2023.3294562](https://doi.org/10.1109/ACCESS.2023.3294562)
-- **Transfer Learning-Based Contagious Diseases Transmission Video Surveillance: A COVID-19 Case Study.** *International Conference on Smart Systems and Emerging Technologies* (Springer), 2025. [doi:10.1007/978-3-031-91235-1_39](https://doi.org/10.1007/978-3-031-91235-1_39)
 
 ---
 
